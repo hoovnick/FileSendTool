@@ -31,10 +31,21 @@ FST skips all of it. The file never moves and never gets copied anywhere.
 
 ## Install
 
-Grab the latest release, unzip, run `fst.exe`. It bundles `cloudflared`, so
-there is nothing else to install and no account to create.
+**[⬇ Download FileSendTool-v0.1.0-windows-x64.zip](https://github.com/hoovnick/FileSendTool/releases/download/v0.1.0/FileSendTool-v0.1.0-windows-x64.zip)** (24 MB, Windows x64)
 
-Or build it:
+Unzip it, open the `FileSendTool` folder inside, run `fst.exe`. It bundles
+`cloudflared`, so there is nothing else to install and no account to create.
+
+> **Not the green "Code → Download ZIP" button.** That gives you the source
+> only — `fst.exe` is a build output and is not in the repository. The built
+> program lives on the [Releases](https://github.com/hoovnick/FileSendTool/releases)
+> page, as the zip linked above.
+
+The binary is unsigned, so Windows SmartScreen will warn on first run: **More
+info → Run anyway**. Defender may also quarantine it; if `fst.exe` vanishes
+after unzipping, check Protection history.
+
+Or build it yourself:
 
 ```powershell
 cargo build --release
