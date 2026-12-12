@@ -19,6 +19,8 @@
 - [x] `package.ps1` builds `dist\` — fst.exe + cloudflared.exe + licences, 79.6 MB
 - [x] Published: https://github.com/hoovnick/FileSendTool (MIT)
 - [x] Release v0.1.0 with a self-contained 23.7 MB zip
+- Release asset must stay named `FileSendTool-windows-x64.zip` — no version in
+  the filename, or the README's `/releases/latest/download/` link breaks
 - [x] Verification: see "Verified" below
 
 ## Verified

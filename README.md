@@ -31,7 +31,7 @@ FST skips all of it. The file never moves and never gets copied anywhere.
 
 ## Install
 
-**[⬇ Download FileSendTool-v0.1.0-windows-x64.zip](https://github.com/hoovnick/FileSendTool/releases/download/v0.1.0/FileSendTool-v0.1.0-windows-x64.zip)** (24 MB, Windows x64)
+**[⬇ Download FileSendTool-windows-x64.zip](https://github.com/hoovnick/FileSendTool/releases/latest/download/FileSendTool-windows-x64.zip)** (24 MB, Windows x64 — always the newest release)
 
 Unzip it, open the `FileSendTool` folder inside, run `fst.exe`. It bundles
 `cloudflared`, so there is nothing else to install and no account to create.
